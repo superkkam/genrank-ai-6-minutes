@@ -180,4 +180,4 @@ docs/screenshots/         # 검수 스크린샷
 ## 만든 사람 / 도구
 
 - 제작: 김경호 (@superkkam), GenRank.com 개발·영상 공모전 2027 개발 트랙 출품작 (참가번호 0091)
-- AI 도구: ChatGPT 기반 코딩 에이전트(Pickle)로 설계·구현·데이터 동기화를 진행했고, 데이터는 GenRank.com API v2로 조회했습니다.
+- AI 도구: AI 코딩 에이전트(Pickle)와 함께 설계·구현·데이터 동기화·검수를 진행했고, 데이터는 GenRank.com API v2로 조회했습니다. 외부 라이브러리·프레임워크 없이 바닐라 HTML/CSS/JS와 Python 표준 라이브러리만 사용했으며, 글꼴만 Pretendard(SIL OFL)를 CDN으로 불러옵니다.
