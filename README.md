@@ -144,6 +144,19 @@ python3 -m unittest discover -s tests    # 합의 등급·순위 변화 규칙 1
 
 검수 스크린샷은 `docs/screenshots/`, 체크 목록은 `docs/verification.md`에 있습니다.
 
+### 검수 기록 (원격 배포 — GitHub Pages)
+
+2026-12-21 10:40 KST GitHub Pages(`main` / 루트) 배포 완료 후, 원격 Chrome(1920×945)으로 **https://superkkam.github.io/genrank-ai-6-minutes/** 를 실제로 열어 확인했습니다.
+
+- 첫 화면: 장만 묶음 카드 6개, 이번 주 합의 현황(16개 항목 · 후보 320곳 — 만장일치 103 · 과반 152 · 갈림 59 · 소수 6), 6명의 회의 참석자(가중치 25·23·19·16·9·8%), 합의 등급 selfTest 11/11 통과
+- 합의 확인서(`#/sheet?items=…`): 묶음 카드 클릭 → 내 리스트 담김 → 3개 항목 섹션(유아 가구 및 아기침대 · 베이비 모니터 및 안전용품 · 공기청정기 및 냉난방 가전), 브랜드 카드 12장과 6칸 스트립·배지·순위 변화 표시, [★ 만장일치만] 필터 동작(★만 남김)
+- 브랜드 한 장(`#/brand/4b1bdee5-…?cat=products-baby-nursery`, 꿈비): 8주 순위 추이 SVG·질문별 언급률·함께 꼽힌 경쟁·인용 출처·다른 항목 순위·메모 입력 표시
+- 실시간 모드(`#/live` 해시 직접 진입): 페이지 새로고침 없이 라우팅, "로컬 프록시 꺼짐" 상태와 안내(`python3 scripts/live_proxy.py`)·키 입력칸·카테고리 검색 표시
+- 네트워크: `index.html`·CSS·JS·`data/index.json`·카테고리 JSON·브랜드 JSON 모두 HTTP 200, 4xx/5xx 0건, 가로 넘침 없음
+- 원격 페이지 → 로컬 프록시 호출용 CORS preflight 확인: `Origin: https://superkkam.github.io` + `Access-Control-Request-Private-Network: true` 에 `204` · `Access-Control-Allow-Private-Network: true` 응답(실제 키로 원격 브라우저 실시간 조회는 로컬 검수 기록만 있고 원격 배포지에서는 미실시)
+
+원격 검수 스크린샷 6장: `documents/genrank-contest/배포_검수_스크린샷/` (공모전 제출 폴더).
+
 ## 저장소 구조
 
 ```
