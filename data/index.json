@@ -1,0 +1,528 @@
+{
+ "generated_at": "2026-12-21T01:02:15Z",
+ "week_start": "2026-12-20",
+ "previous_week": "2026-12-13",
+ "methodology_version": "7.2",
+ "source": "GenRank.com",
+ "source_url": "https://www.genrank.com",
+ "disclaimer": "AI 답변 빈도 기반 순위이며 판매량·품질 순위가 아닙니다.",
+ "grade_rule": {
+  "unanimous": "6곳 모두 언급",
+  "majority": "4~5곳 언급(과반)",
+  "split": "2~3곳 언급",
+  "minority": "1곳만 언급"
+ },
+ "models": [
+  {
+   "model_id": "openai/gpt-6-luna",
+   "name": "GPT-6 Luna",
+   "provider": "OpenAI",
+   "weight": 0.25,
+   "short": "GPT-6"
+  },
+  {
+   "model_id": "serpapi/naver-ai-overview",
+   "name": "Naver AI Briefing",
+   "provider": "Naver",
+   "weight": 0.23,
+   "short": "네이버 브리핑"
+  },
+  {
+   "model_id": "anthropic/claude-haiku-5.5",
+   "name": "Claude Haiku 5.5",
+   "provider": "Anthropic",
+   "weight": 0.19,
+   "short": "Claude"
+  },
+  {
+   "model_id": "google/gemini-3.5-flash-lite",
+   "name": "Gemini 3.5 Flash-Lite",
+   "provider": "Google",
+   "weight": 0.16,
+   "short": "Gemini"
+  },
+  {
+   "model_id": "serpapi/google-ai-overview",
+   "name": "Google AI Overviews",
+   "provider": "Google",
+   "weight": 0.09,
+   "short": "구글 AI 개요"
+  },
+  {
+   "model_id": "serpapi/naver-ai-mode",
+   "name": "Naver AI Tab",
+   "provider": "Naver",
+   "weight": 0.08,
+   "short": "네이버 AI탭"
+  }
+ ],
+ "runs": [
+  {
+   "week_start": "2026-12-20",
+   "status": "completed",
+   "questions_total": 2938,
+   "questions_completed": 2938,
+   "completed_at": "2026-12-19T16:32:51.590323+00:00"
+  },
+  {
+   "week_start": "2026-12-13",
+   "status": "completed",
+   "questions_total": 2929,
+   "questions_completed": 2929,
+   "completed_at": "2026-12-12T16:32:26.790008+00:00"
+  },
+  {
+   "week_start": "2026-12-06",
+   "status": "completed",
+   "questions_total": 2929,
+   "questions_completed": 2929,
+   "completed_at": "2026-12-05T16:36:01.416763+00:00"
+  },
+  {
+   "week_start": "2026-11-29",
+   "status": "completed",
+   "questions_total": 2917,
+   "questions_completed": 2917,
+   "completed_at": "2026-11-28T17:16:39.138587+00:00"
+  }
+ ],
+ "methodology_current": {
+  "version": "7.2",
+  "effective_from": "2026-12-20"
+ },
+ "bundles": [
+  {
+   "id": "nursery",
+   "emoji": "🛏️",
+   "title": "아기방 장만",
+   "desc": "아기침대·베이비 모니터·공기청정기 — 아기방을 채우는 가장 큰 지출부터",
+   "categories": [
+    {
+     "key": "products-baby-nursery",
+     "short": "아기침대·유아가구"
+    },
+    {
+     "key": "products-baby-safety",
+     "short": "베이비 모니터·안전"
+    },
+    {
+     "key": "products-home-air",
+     "short": "공기청정기·냉난방"
+    }
+   ]
+  },
+  {
+   "id": "bath-diaper",
+   "emoji": "🧴",
+   "title": "목욕·기저귀",
+   "desc": "매일 쓰는 베이비 스킨케어·목욕용품과 기저귀·물티슈",
+   "categories": [
+    {
+     "key": "products-baby-care",
+     "short": "스킨케어·목욕"
+    },
+    {
+     "key": "products-baby-diapering",
+     "short": "기저귀·물티슈"
+    }
+   ]
+  },
+  {
+   "id": "feeding",
+   "emoji": "🍼",
+   "title": "수유·이유식",
+   "desc": "젖병·수유용품, 분유, 이유식까지 먹이는 것 한 묶음",
+   "categories": [
+    {
+     "key": "products-baby-feeding",
+     "short": "수유·이유 용품"
+    },
+    {
+     "key": "products-baby-formula",
+     "short": "분유"
+    },
+    {
+     "key": "products-baby-food",
+     "short": "이유식·유아식"
+    }
+   ]
+  },
+  {
+   "id": "outing",
+   "emoji": "🚼",
+   "title": "외출 준비",
+   "desc": "유모차·카시트, 아기띠, 유아동 의류",
+   "categories": [
+    {
+     "key": "products-baby-strollers",
+     "short": "유모차·카시트"
+    },
+    {
+     "key": "products-baby-carriers",
+     "short": "아기띠·힙시트"
+    },
+    {
+     "key": "products-baby-clothing",
+     "short": "유아동 의류"
+    }
+   ]
+  },
+  {
+   "id": "play",
+   "emoji": "🧸",
+   "title": "놀이방",
+   "desc": "장난감과 아동 도서",
+   "categories": [
+    {
+     "key": "products-baby-toys",
+     "short": "장난감"
+    },
+    {
+     "key": "content-books-children",
+     "short": "아동 도서"
+    }
+   ]
+  },
+  {
+   "id": "home",
+   "emoji": "🏠",
+   "title": "집 살림 확장",
+   "desc": "세제·청소용품, 청소기, 정수기 — 아기가 오면 바뀌는 집 살림",
+   "categories": [
+    {
+     "key": "products-home-cleaning",
+     "short": "세제·청소용품"
+    },
+    {
+     "key": "products-home-vacuums",
+     "short": "청소기·로봇청소기"
+    },
+    {
+     "key": "products-home-water-purifiers",
+     "short": "정수기"
+    }
+   ]
+  }
+ ],
+ "categories": [
+  {
+   "key": "products-baby-nursery",
+   "name_ko": "유아 가구 및 아기침대",
+   "short": "아기침대·유아가구",
+   "brands": 20,
+   "questions": 11,
+   "week_start": "2026-12-20",
+   "methodology_version": "7.2",
+   "grade_counts": {
+    "unanimous": 3,
+    "majority": 10,
+    "split": 7
+   },
+   "unanimous_top": {
+    "id": "4b1bdee5-3723-47f2-b93e-fe05cffec36e",
+    "name": "꿈비",
+    "rank": 2
+   },
+   "trials_4w": 192
+  },
+  {
+   "key": "products-baby-safety",
+   "name_ko": "베이비 모니터 및 안전용품",
+   "short": "베이비 모니터·안전",
+   "brands": 20,
+   "questions": 11,
+   "week_start": "2026-12-20",
+   "methodology_version": "7.2",
+   "grade_counts": {
+    "unanimous": 3,
+    "majority": 10,
+    "split": 7
+   },
+   "unanimous_top": {
+    "id": "17f70e88-a502-4d9b-b001-fc614296836b",
+    "name": "아가드",
+    "rank": 1
+   },
+   "trials_4w": 192
+  },
+  {
+   "key": "products-home-air",
+   "name_ko": "공기청정기 및 냉난방 가전",
+   "short": "공기청정기·냉난방",
+   "brands": 20,
+   "questions": 12,
+   "week_start": "2026-12-20",
+   "methodology_version": "7.2",
+   "grade_counts": {
+    "unanimous": 9,
+    "majority": 9,
+    "split": 2
+   },
+   "unanimous_top": {
+    "id": "8797a3d9-93b6-4e3c-a97c-d4d658fb43c2",
+    "name": "LG전자",
+    "rank": 1
+   },
+   "trials_4w": 192
+  },
+  {
+   "key": "products-baby-care",
+   "name_ko": "베이비 스킨케어 및 목욕용품",
+   "short": "스킨케어·목욕",
+   "brands": 20,
+   "questions": 11,
+   "week_start": "2026-12-20",
+   "methodology_version": "7.2",
+   "grade_counts": {
+    "majority": 12,
+    "split": 6,
+    "minority": 2
+   },
+   "unanimous_top": null,
+   "trials_4w": 192
+  },
+  {
+   "key": "products-baby-diapering",
+   "name_ko": "기저귀 및 물티슈",
+   "short": "기저귀·물티슈",
+   "brands": 20,
+   "questions": 10,
+   "week_start": "2026-12-20",
+   "methodology_version": "7.2",
+   "grade_counts": {
+    "unanimous": 10,
+    "majority": 9,
+    "split": 1
+   },
+   "unanimous_top": {
+    "id": "d527f37d-9683-450e-ac76-5a9be6f0c70f",
+    "name": "하기스",
+    "rank": 1
+   },
+   "trials_4w": 192
+  },
+  {
+   "key": "products-baby-feeding",
+   "name_ko": "수유 및 이유 용품",
+   "short": "수유·이유 용품",
+   "brands": 20,
+   "questions": 10,
+   "week_start": "2026-12-20",
+   "methodology_version": "7.2",
+   "grade_counts": {
+    "majority": 7,
+    "unanimous": 5,
+    "split": 7,
+    "minority": 1
+   },
+   "unanimous_top": {
+    "id": "323fd92a-5e14-4690-9885-16fc2548d5e4",
+    "name": "베이비브레짜",
+    "rank": 2
+   },
+   "trials_4w": 192
+  },
+  {
+   "key": "products-baby-formula",
+   "name_ko": "분유",
+   "short": "분유",
+   "brands": 20,
+   "questions": 5,
+   "week_start": "2026-12-20",
+   "methodology_version": "7.2",
+   "grade_counts": {
+    "unanimous": 6,
+    "majority": 10,
+    "split": 3,
+    "minority": 1
+   },
+   "unanimous_top": {
+    "id": "bbb3ec39-0b58-4eae-bb18-562c21eebdfc",
+    "name": "압타밀",
+    "rank": 1
+   },
+   "trials_4w": 120
+  },
+  {
+   "key": "products-baby-food",
+   "name_ko": "이유식 및 유아식",
+   "short": "이유식·유아식",
+   "brands": 20,
+   "questions": 5,
+   "week_start": "2026-12-20",
+   "methodology_version": "7.2",
+   "grade_counts": {
+    "unanimous": 5,
+    "majority": 13,
+    "split": 2
+   },
+   "unanimous_top": {
+    "id": "2d9bf854-ee8f-4a2d-acef-9ded934f8c80",
+    "name": "베베쿡",
+    "rank": 1
+   },
+   "trials_4w": 120
+  },
+  {
+   "key": "products-baby-strollers",
+   "name_ko": "유모차 및 카시트",
+   "short": "유모차·카시트",
+   "brands": 20,
+   "questions": 10,
+   "week_start": "2026-12-20",
+   "methodology_version": "7.2",
+   "grade_counts": {
+    "unanimous": 8,
+    "majority": 10,
+    "split": 2
+   },
+   "unanimous_top": {
+    "id": "3fbe1f0e-6b4f-442a-9206-7561e2c8c400",
+    "name": "조이 아이스핀 360",
+    "rank": 1
+   },
+   "trials_4w": 192
+  },
+  {
+   "key": "products-baby-carriers",
+   "name_ko": "아기띠 및 힙시트",
+   "short": "아기띠·힙시트",
+   "brands": 20,
+   "questions": 4,
+   "week_start": "2026-12-20",
+   "methodology_version": "7.2",
+   "grade_counts": {
+    "unanimous": 6,
+    "majority": 7,
+    "split": 6,
+    "minority": 1
+   },
+   "unanimous_top": {
+    "id": "e7538d66-43f8-4cf7-9c9b-94c820e64ee0",
+    "name": "BabyBjörn Mini",
+    "rank": 1
+   },
+   "trials_4w": 96
+  },
+  {
+   "key": "products-baby-clothing",
+   "name_ko": "유아동 의류",
+   "short": "유아동 의류",
+   "brands": 20,
+   "questions": 10,
+   "week_start": "2026-12-20",
+   "methodology_version": "7.2",
+   "grade_counts": {
+    "unanimous": 16,
+    "majority": 4
+   },
+   "unanimous_top": {
+    "id": "2962e567-9e58-469b-847d-bc785718de9b",
+    "name": "탑텐키즈",
+    "rank": 1
+   },
+   "trials_4w": 192
+  },
+  {
+   "key": "products-baby-toys",
+   "name_ko": "장난감",
+   "short": "장난감",
+   "brands": 20,
+   "questions": 11,
+   "week_start": "2026-12-20",
+   "methodology_version": "7.2",
+   "grade_counts": {
+    "unanimous": 8,
+    "majority": 11,
+    "split": 1
+   },
+   "unanimous_top": {
+    "id": "5999146a-4789-4812-9506-2115e754c122",
+    "name": "레고",
+    "rank": 1
+   },
+   "trials_4w": 192
+  },
+  {
+   "key": "content-books-children",
+   "name_ko": "아동 도서",
+   "short": "아동 도서",
+   "brands": 20,
+   "questions": 7,
+   "week_start": "2026-12-20",
+   "methodology_version": "7.2",
+   "grade_counts": {
+    "majority": 14,
+    "unanimous": 5,
+    "split": 1
+   },
+   "unanimous_top": {
+    "id": "e1d3f95d-b148-4c78-8d9b-438928145749",
+    "name": "알사탕",
+    "rank": 2
+   },
+   "trials_4w": 144
+  },
+  {
+   "key": "products-home-cleaning",
+   "name_ko": "세제 및 청소용품",
+   "short": "세제·청소용품",
+   "brands": 20,
+   "questions": 11,
+   "week_start": "2026-12-20",
+   "methodology_version": "7.2",
+   "grade_counts": {
+    "majority": 9,
+    "split": 8,
+    "unanimous": 3
+   },
+   "unanimous_top": {
+    "id": "1e6c021b-0904-4515-b98f-13fb581dd3d9",
+    "name": "유한락스 곰팡이제거제",
+    "rank": 4
+   },
+   "trials_4w": 192
+  },
+  {
+   "key": "products-home-vacuums",
+   "name_ko": "청소기 및 로봇청소기",
+   "short": "청소기·로봇청소기",
+   "brands": 20,
+   "questions": 11,
+   "week_start": "2026-12-20",
+   "methodology_version": "7.2",
+   "grade_counts": {
+    "unanimous": 8,
+    "majority": 8,
+    "split": 4
+   },
+   "unanimous_top": {
+    "id": "b1e00c62-180d-4eb2-a46b-cb26f3a29d6b",
+    "name": "로보락 S10 MaxV Ultra",
+    "rank": 1
+   },
+   "trials_4w": 192
+  },
+  {
+   "key": "products-home-water-purifiers",
+   "name_ko": "정수기",
+   "short": "정수기",
+   "brands": 20,
+   "questions": 6,
+   "week_start": "2026-12-20",
+   "methodology_version": "7.2",
+   "grade_counts": {
+    "unanimous": 8,
+    "majority": 9,
+    "minority": 1,
+    "split": 2
+   },
+   "unanimous_top": {
+    "id": "1a9d5221-0d86-4430-a9f6-68ce1c5183e4",
+    "name": "SK매직",
+    "rank": 3
+   },
+   "trials_4w": 144
+  }
+ ]
+}

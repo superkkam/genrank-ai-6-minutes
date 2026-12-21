@@ -1,0 +1,12 @@
+# 비밀값·로컬 캐시
+.env
+.env.local
+.env.*.local
+.cache/
+__pycache__/
+*.pyc
+.DS_Store
+node_modules/
+
+# 로컬 검수 스크래치
+tmp/
