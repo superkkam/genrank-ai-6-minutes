@@ -125,7 +125,7 @@ index.html                # 앱 셸 (해시 라우팅: #/ , #/sheet , #/brand/<i
 assets/styles.css         # 디자인 토큰·반응형(390px 우선)·다크 모드
 assets/app.js             # 화면·상태(localStorage/sessionStorage)·오류/빈 상태
 assets/consensus.js       # 합의 등급 계산 (브라우저용, lib/consensus.py와 같은 규칙)
-assets/live.js            # 실시간 모드 (본인 키, 로컬 프록시)
+assets/live.js            # 실시간 모드 API 클라이언트 (본인 키, 로컬 프록시 감지·호출)
 data/index.json           # 에디션·서비스·묶음·항목 요약
 data/categories/<key>.json# 항목별 순위·matrix·추이·graph·citations·질문 결과 (16개)
 data/entities/<id>.json   # 상위 후보 브랜드 한 장 (125개)
